@@ -1,0 +1,9 @@
+{
+  "geode": "6.1.0",
+  "gd": { "android": "2.2091" },
+  "id": "rainy144.replaybot",
+  "name": "XReplayBot",
+  "version": "v1.0.0",
+  "developer": "rainy144",
+  "description": "Record and play back macros, with speedhack and noclip."
+}
