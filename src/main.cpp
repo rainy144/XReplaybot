@@ -19,9 +19,10 @@ namespace bot {
     bool injecting = false, noclip = false, cheated = false;
     float speed = 1.f;
     std::string name = "macro";
-          std::filesystem::path path() {
+
+    std::filesystem::path path() {
         return (Mod::get()->getSaveDir() / (name + ".rbot")).toStdPath();
-          }
+    }
     bool save() {
         std::ofstream f(path());
         for (auto& i : macro)
