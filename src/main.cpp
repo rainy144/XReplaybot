@@ -1,4 +1,5 @@
 #include <Geode/Geode.hpp>
+#include <asp/fs/std.hpp>
 #include <Geode/modify/GJBaseGameLayer.hpp>
 #include <Geode/modify/PlayLayer.hpp>
 #include <Geode/modify/PauseLayer.hpp>
@@ -18,10 +19,9 @@ namespace bot {
     bool injecting = false, noclip = false, cheated = false;
     float speed = 1.f;
     std::string name = "macro";
-
-    std::filesystem::path path() {
-        return Mod::get()->getSaveDir() / (name + ".rbot");
-    }
+          std::filesystem::path path() {
+        return (Mod::get()->getSaveDir() / (name + ".rbot")).toStdPath();
+          }
     bool save() {
         std::ofstream f(path());
         for (auto& i : macro)
